@@ -19,7 +19,7 @@ Arda Cinar Demirtas<sup>2</sup> · Mahbod Tajdini<sup>2</sup> · Martin Orrje<su
 [![Hugging Face dataset](https://img.shields.io/badge/Hugging_Face-Dataset-FFD21E)](https://huggingface.co/datasets/frankchang1000/SIMbue)
 [![BibTeX](https://img.shields.io/badge/BibTeX-cite-555555)](#citation)
 
-<img src="https://www.pair.toronto.edu/SIMbue-website/assets/teaser.webp" width="900" alt="Two robot arms and bottles on the reconstructed table. The scene camera moves from the blue demonstration view to the orange view, 55 degrees away.">
+<img src="https://www.pair.toronto.edu/SIMbue-website/assets/teaser.webp" width="560" alt="Two robot arms and bottles on the reconstructed table. The scene camera moves from the blue demonstration view to the orange view, 55 degrees away.">
 
 </div>
 
