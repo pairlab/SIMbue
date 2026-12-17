@@ -1,18 +1,22 @@
 <div align="center">
 
-<img src="https://www.pair.toronto.edu/SIMbue-website/assets/simbue-logo.svg" height="64" alt="SIMbue">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/simbue-logo-dark.svg">
+  <img src="./assets/simbue-logo.svg" height="64" alt="SIMbue">
+</picture>
 
 # SIMbue: Simulation Imbues Visuomotor Policies with Viewpoint Robustness
 
-Frank Chang<sup>1,2</sup> · Gaurav Mitra<sup>1</sup> · Albert Wilcox<sup>1</sup> · Pranav Somu<sup>1</sup> · Keerthi Kaashyap<sup>1</sup> ·
+Frank Chang<sup>1,2</sup> · Gaurav Mitra<sup>1</sup> · Albert Wilcox<sup>1</sup> · Pranav Somu<sup>1</sup> · Keerthi Kaashyap<sup>1,2</sup> ·
 Arda Cinar Demirtas<sup>2</sup> · Mahbod Tajdini<sup>2</sup> · Martin Orrje<sup>2</sup> · Roham Zendehdel Nobari<sup>2</sup> · Animesh Garg<sup>1,2</sup>
 
-<sup>1</sup>Georgia Institute of Technology &nbsp;&nbsp; <sup>2</sup>MicroAGI
+<sup>1</sup>Georgia Institute of Technology &nbsp;&nbsp; <sup>2</sup>microagi
 
 [![Project page](https://img.shields.io/badge/Project-Page-1f6feb)](https://www.pair.toronto.edu/SIMbue-website/)
 [![Paper](https://img.shields.io/badge/Paper-coming_soon-8250df)](#citation)
 [![arXiv](https://img.shields.io/badge/arXiv-coming_soon-b31b1b?logo=arxiv&logoColor=white)](#citation)
 [![Video](https://img.shields.io/badge/Video-watch-e36209)](https://www.pair.toronto.edu/SIMbue-website/#real-robot)
+[![Hugging Face dataset](https://img.shields.io/badge/Hugging_Face-Dataset-FFD21E)](https://huggingface.co/datasets/frankchang1000/SIMbue)
 [![BibTeX](https://img.shields.io/badge/BibTeX-cite-555555)](#citation)
 
 <img src="https://www.pair.toronto.edu/SIMbue-website/assets/teaser.webp" width="900" alt="Two robot arms and bottles on the reconstructed table. The scene camera moves from the blue demonstration view to the orange view, 55 degrees away.">
@@ -29,8 +33,9 @@ scene features, wrist views and robot state to predict joint commands.
 For training and inference, use Python 3.10+ and run `pip install -e '.[vision]'`.
 For rendering and evaluation, follow the [Isaac Lab setup](SIMULATION.md#install).
 
-Place `checkpoints/`, `data/` and `scenes/` in the repository root (about
-102 GiB in total). Each directory contains `croissant/` (one arm) and
+Download the [SIMbue dataset from Hugging Face](https://huggingface.co/datasets/frankchang1000/SIMbue#download)
+and link `checkpoints/`, `data/` and `scenes/` into the repository root.
+Each directory contains `croissant/` (one arm) and
 `bottles/` (two arms). Real and simulated demonstrations of the same task
 share the visual models.
 
