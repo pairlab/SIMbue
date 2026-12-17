@@ -4,7 +4,7 @@
 
 # SIMbue: Simulation Imbues Visuomotor Policies with Viewpoint Robustness
 
-Frank Chang<sup>2</sup> · Gaurav Mitra<sup>1</sup> · Albert Wilcox<sup>1</sup> · Pranav Somu<sup>1</sup> · Keerthi Kaashyap<sup>1</sup> ·
+Frank Chang<sup>1,2</sup> · Gaurav Mitra<sup>1</sup> · Albert Wilcox<sup>1</sup> · Pranav Somu<sup>1</sup> · Keerthi Kaashyap<sup>1</sup> ·
 Arda Cinar Demirtas<sup>2</sup> · Mahbod Tajdini<sup>2</sup> · Martin Orrje<sup>2</sup> · Roham Zendehdel Nobari<sup>2</sup> · Animesh Garg<sup>1,2</sup>
 
 <sup>1</sup>Georgia Institute of Technology &nbsp;&nbsp; <sup>2</sup>MicroAGI
