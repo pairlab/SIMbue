@@ -10,7 +10,9 @@ Arda Cinar Demirtas<sup>2</sup> · Mahbod Tajdini<sup>2</sup> · Martin Orrje<su
 <sup>1</sup>Georgia Institute of Technology &nbsp;&nbsp; <sup>2</sup>MicroAGI
 
 [![Project page](https://img.shields.io/badge/Project-Page-1f6feb)](https://www.pair.toronto.edu/SIMbue-website/)
+[![Paper](https://img.shields.io/badge/Paper-coming_soon-8250df)](#citation)
 [![arXiv](https://img.shields.io/badge/arXiv-coming_soon-b31b1b?logo=arxiv&logoColor=white)](#citation)
+[![Video](https://img.shields.io/badge/Video-watch-e36209)](https://www.pair.toronto.edu/SIMbue-website/#real-robot)
 [![BibTeX](https://img.shields.io/badge/BibTeX-cite-555555)](#citation)
 
 <img src="https://www.pair.toronto.edu/SIMbue-website/assets/teaser.webp" width="900" alt="Two robot arms and bottles on the reconstructed table. The scene camera moves from the blue demonstration view to the orange view, 55 degrees away.">
