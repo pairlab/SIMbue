@@ -1,0 +1,16 @@
+__pycache__/
+*.egg-info/
+.venv/
+build/
+dist/
+data/
+scenes/
+checkpoints/
+runs/
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.safetensors
+.ruff_cache/
+.pytest_cache/

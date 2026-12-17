@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simbue"
+version = "0.1.0"
+description = "Viewpoint-robust manipulation with canonical visual features and diffusion policies"
+readme = "README.md"
+license-files = ["LICENSE", "THIRD_PARTY.md"]
+requires-python = ">=3.10"
+dependencies = [
+    "h5py>=3.10",
+    "numpy>=1.26",
+    "torch>=2.5",
+]
+
+[project.optional-dependencies]
+vision = ["timm>=1.0.22", "torchvision>=0.20"]
+
+[tool.setuptools]
+packages = ["simbue", "simbue_isaac"]
+
+[tool.ruff]
+line-length = 100
