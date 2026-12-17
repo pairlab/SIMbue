@@ -19,7 +19,10 @@ Arda&nbsp;C.&nbsp;Demirtas<sup>2</sup> · Mahbod&nbsp;Tajdini<sup>2</sup> · Mar
 [![Hugging Face dataset](https://img.shields.io/badge/Hugging_Face-Dataset-FFD21E)](https://huggingface.co/datasets/frankchang1000/SIMbue)
 [![BibTeX](https://img.shields.io/badge/BibTeX-cite-555555)](#citation)
 
-<img src="./assets/teaser.webp" width="560" alt="Two robot arms and bottles on the reconstructed table. The scene camera moves from the blue demonstration view to the orange view, 55 degrees away.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/teaser-dark.gif">
+  <img src="./assets/teaser.gif" width="560" alt="Simulated replay of a bimanual demonstration on the reconstructed table: two robot arms stand two lying bottles upright and return to rest. Blue marks the demonstration camera, orange the new view 55 degrees away.">
+</picture>
 
 </div>
 
