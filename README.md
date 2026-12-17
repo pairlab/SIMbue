@@ -1,4 +1,21 @@
-# SIMbue
+<div align="center">
+
+<img src="https://www.pair.toronto.edu/SIMbue-website/assets/simbue-logo.svg" height="64" alt="SIMbue">
+
+# SIMbue: Simulation Imbues Visuomotor Policies with Viewpoint Robustness
+
+Frank Chang<sup>2</sup> · Gaurav Mitra<sup>1</sup> · Albert Wilcox<sup>1</sup> · Pranav Somu<sup>1</sup> · Keerthi Kaashyap<sup>1</sup> ·
+Arda Cinar Demirtas<sup>2</sup> · Mahbod Tajdini<sup>2</sup> · Martin Orrje<sup>2</sup> · Roham Zendehdel Nobari<sup>2</sup> · Animesh Garg<sup>1,2</sup>
+
+<sup>1</sup>Georgia Institute of Technology &nbsp;&nbsp; <sup>2</sup>MicroAGI
+
+[![Project page](https://img.shields.io/badge/Project-Page-1f6feb)](https://www.pair.toronto.edu/SIMbue-website/)
+[![arXiv](https://img.shields.io/badge/arXiv-coming_soon-b31b1b?logo=arxiv&logoColor=white)](#citation)
+[![BibTeX](https://img.shields.io/badge/BibTeX-cite-555555)](#citation)
+
+<img src="https://www.pair.toronto.edu/SIMbue-website/assets/teaser.webp" width="900" alt="Two robot arms and bottles on the reconstructed table. The scene camera moves from the blue demonstration view to the orange view, 55 degrees away.">
+
+</div>
 
 SIMbue represents the scene from a fixed virtual camera as the physical
 camera moves. SNAP predicts DINOv3 features for that view. LVSM renders
@@ -144,3 +161,28 @@ and checkpoints have separate terms. See [third-party notices](THIRD_PARTY.md).
 | Load and reset Isaac scenes | [Simulator guide](SIMULATION.md) · [runtime.py](simbue_isaac/runtime.py) · [scene.py](simbue_isaac/scene.py) |
 | Set camera poses and render views | [camera.py](simbue_isaac/camera.py) · [render.py](simbue_isaac/render.py) |
 | Check placements and success criteria | [croissant.py](simbue_isaac/croissant.py) · [bottles.py](simbue_isaac/bottles.py) |
+
+## Citation
+
+If you use SIMbue, please cite:
+
+```bibtex
+@misc{chang_simbue,
+  title         = {{SIMbue}: Simulation Imbues Visuomotor Policies with Viewpoint Robustness},
+  author        = {Frank Chang and
+                   Gaurav Mitra and
+                   Albert Wilcox and
+                   Pranav Somu and
+                   Keerthi Kaashyap and
+                   Arda Cinar Demirtas and
+                   Mahbod Tajdini and
+                   Martin Orrje and
+                   Roham Zendehdel Nobari and
+                   Animesh Garg},
+  year          = {YYYY},
+  eprint        = {XXXX.XXXXX},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/XXXX.XXXXX}
+}
+```
