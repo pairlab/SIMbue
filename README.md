@@ -7,10 +7,10 @@
 
 # SIMbue: Simulation Imbues Visuomotor Policies with Viewpoint Robustness
 
-Frank Chang<sup>1,2</sup> · Gaurav Mitra<sup>1</sup> · Albert Wilcox<sup>1</sup> · Pranav Somu<sup>1</sup> · Keerthi Kaashyap<sup>1,2</sup> ·
-Arda C. Demirtas<sup>2</sup> · Mahbod Tajdini<sup>2</sup> · Martin Orrje<sup>2</sup> · Roham Z. Nobari<sup>2</sup> · Animesh Garg<sup>1,2</sup>
+Frank&nbsp;Chang<sup>1,2</sup> · Gaurav&nbsp;Mitra<sup>1</sup> · Albert&nbsp;Wilcox<sup>1</sup> · Pranav&nbsp;Somu<sup>1</sup> · Keerthi&nbsp;Kaashyap<sup>1,2</sup> ·
+Arda&nbsp;C.&nbsp;Demirtas<sup>2</sup> · Mahbod&nbsp;Tajdini<sup>2</sup> · Martin&nbsp;Orrje<sup>2</sup> · Roham&nbsp;Z.&nbsp;Nobari<sup>2</sup> · Animesh&nbsp;Garg<sup>1,2</sup>
 
-<sup>1</sup>Georgia Institute of Technology &nbsp;&nbsp; <sup>2</sup>microagi
+<sup>1</sup>Georgia&nbsp;Institute&nbsp;of&nbsp;Technology &nbsp;&nbsp; <sup>2</sup>microagi
 
 [![Project page](https://img.shields.io/badge/Project-Page-1f6feb)](https://www.pair.toronto.edu/SIMbue-website/)
 [![Paper](https://img.shields.io/badge/Paper-coming_soon-8250df)](#citation)
