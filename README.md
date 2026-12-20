@@ -15,7 +15,7 @@ Arda&nbsp;C.&nbsp;Demirtas<sup>2</sup> · Mahbod&nbsp;Tajdini<sup>2</sup> · Mar
 [![Project page](https://img.shields.io/badge/Project-Page-1f6feb)](https://www.pair.toronto.edu/SIMbue-website/)
 [![Paper](https://img.shields.io/badge/Paper-coming_soon-8250df)](#citation)
 [![arXiv](https://img.shields.io/badge/arXiv-coming_soon-b31b1b?logo=arxiv&logoColor=white)](#citation)
-[![Video](https://img.shields.io/badge/Video-watch-e36209)](https://www.pair.toronto.edu/SIMbue-website/#real-robot)
+[![Video](https://img.shields.io/badge/Video-watch-e36209)](https://www.pair.toronto.edu/SIMbue-website/#video)
 [![Hugging Face dataset](https://img.shields.io/badge/Hugging_Face-Dataset-FFD21E)](https://huggingface.co/datasets/frankchang1000/SIMbue)
 [![BibTeX](https://img.shields.io/badge/BibTeX-cite-555555)](#citation)
 
